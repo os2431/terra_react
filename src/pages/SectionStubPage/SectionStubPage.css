@@ -1,0 +1,89 @@
+.terra-stub__eyebrow {
+  margin: 0 0 14px 2px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-olive);
+}
+
+.terra-stub__banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background-color: var(--color-olive);
+  color: var(--color-text-on-olive);
+  border-radius: var(--radius-lg);
+  padding: 40px 44px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 28px;
+}
+
+.terra-stub__title {
+  margin: 0 0 12px;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.terra-stub__description {
+  margin: 0;
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.5;
+  opacity: 0.92;
+}
+
+.terra-stub__back {
+  background-color: var(--color-ochre);
+  color: var(--color-text-on-ochre);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-button);
+  flex-shrink: 0;
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.terra-stub__back:hover {
+  background-color: var(--color-ochre-hover);
+  transform: translateY(-1px);
+}
+
+.terra-stub__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.terra-stub__card {
+  background-color: var(--color-surface);
+  border-radius: 16px;
+  padding: 26px 24px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.terra-stub__card-number {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-olive);
+}
+
+.terra-stub__card-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.terra-stub__card-note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}

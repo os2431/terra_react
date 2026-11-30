@@ -1,0 +1,73 @@
+.terra-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background-color: var(--color-surface);
+  border-radius: 14px;
+  padding: 11px 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.terra-logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--color-olive);
+  padding: 4px 0;
+  flex-shrink: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.terra-logo:hover {
+  opacity: 0.85;
+}
+
+.terra-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 4.2vw, 68px);
+  flex: 1;
+}
+
+.terra-nav__link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  padding: 6px 2px;
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.terra-nav__link:hover {
+  color: var(--color-olive);
+}
+
+.terra-nav__link--active {
+  color: var(--color-olive);
+  font-weight: 700;
+}
+
+.terra-header__cta {
+  background-color: var(--color-olive);
+  color: var(--color-text-on-olive);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 13px 32px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-button);
+  flex-shrink: 0;
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.terra-header__cta:hover {
+  background-color: var(--color-olive-hover);
+  transform: translateY(-1px);
+}
+
+.terra-header__cta:active {
+  transform: translateY(0);
+}

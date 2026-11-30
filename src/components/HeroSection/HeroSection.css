@@ -1,0 +1,126 @@
+.terra-hero__eyebrow {
+  margin: 0 0 14px 2px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-olive);
+}
+
+.terra-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 405px) 1fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.terra-feature-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 416px;
+  padding: 22px 48px 104px;
+  background-color: var(--color-olive);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  color: var(--color-text-on-olive);
+}
+
+.terra-feature-card__number {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.terra-feature-card__label {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.terra-hero__content {
+  padding-top: 4px;
+}
+
+.terra-hero__title {
+  margin: 0 0 54px;
+  font-size: clamp(34px, 3.6vw, 48px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.terra-hero__description {
+  margin: 0 0 64px;
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
+
+.terra-hero__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.terra-hero__cta {
+  background-color: var(--color-ochre);
+  color: var(--color-text-on-ochre);
+  font-size: 15px;
+  font-weight: 700;
+  padding: 18px 46px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-button);
+  margin-right: clamp(0px, 3vw, 44px);
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.terra-hero__cta:hover {
+  background-color: var(--color-ochre-hover);
+  transform: translateY(-1px);
+}
+
+.terra-hero__cta:active {
+  transform: translateY(0);
+}
+
+.terra-swatch-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.terra-swatch-card {
+  width: 164px;
+  height: 108px;
+  background-color: var(--color-surface);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+}
+
+.terra-swatch-card:hover {
+  transform: translateY(-2px);
+}
+
+.terra-swatch-circle {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  box-shadow: var(--shadow-circle);
+}
+
+.terra-swatch-circle--ochre {
+  background-color: var(--color-ochre);
+}
+
+.terra-swatch-circle--olive {
+  background-color: var(--color-olive);
+}

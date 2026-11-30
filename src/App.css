@@ -1,0 +1,22 @@
+.terra-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 28px 44px 16px;
+}
+
+.terra-container {
+  width: 100%;
+  max-width: var(--container-max);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.terra-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

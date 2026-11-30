@@ -1,0 +1,33 @@
+.terra-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.terra-step-card {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+  background-color: var(--color-surface);
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition-fast);
+}
+
+.terra-step-card:hover {
+  transform: translateY(-2px);
+}
+
+.terra-step-card__number {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-olive);
+}
+
+.terra-step-card__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
