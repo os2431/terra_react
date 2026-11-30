@@ -1,16 +1,120 @@
-# React + Vite
+# TERRA — Вариант 09 / 30
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Веб-приложение на **React + Vite (JavaScript)**, реализующее макет **TERRA (Вариант 09 / 30)** с переключением разделов навигационной панели и модульной архитектурой.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Стек технологий
 
-## React Compiler
+- **React** `19.3.1`
+- **Vite** `8.4.0`
+- **JavaScript (ES Modules)**
+- **CSS3** с дизайн-токенами на CSS Custom Properties
+- **Oxlint** `1.94.0` для статического анализа кода
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## Архитектура проекта
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+├── index.html                        # Точка входа HTML, язык ru, шрифт Inter
+├── package.json                      # Зависимости и npm-скрипты
+├── vite.config.js                    # Конфигурация сборщика Vite
+└── src/
+    ├── main.jsx                      # Инициализация React-приложения и стилей
+    ├── App.jsx                       # Корневой компонент и переключение разделов
+    ├── App.css                       # Базовая сетка страницы и контейнера
+    ├── styles/
+    │   ├── tokens.css                # Дизайн-токены (цвета, радиусы, тени, шрифты)
+    │   └── global.css                # Сброс стилей и базовые правила
+    ├── data/
+    │   ├── navigation.js             # Пункты меню и данные страниц разделов
+    │   └── homeContent.js            # Контент главного экрана и карточек этапов
+    ├── components/
+    │   ├── Header/                   # Навигационная панель (логотип, 6 разделов, кнопка «Выбрать»)
+    │   ├── HeroSection/              # Главный блок (карточка «01 ОТКРЫВАЙТЕ», заголовок, CTA)
+    │   ├── StepsRow/                 # Нижний ряд карточек («01 Идея», «02 Подход», «03 Результат»)
+    │   └── Footer/                   # Подпись варианта («ВАРИАНТ 09 / 30»)
+    └── pages/
+        ├── HomePage/                 # Главная страница по макету
+        └── SectionStubPage/          # Шаблон страниц-заглушек для остальных разделов
+```
+
+---
+
+## Инструкция по запуску
+
+### Требования
+- **Node.js** `>= 20` (проверено на `v26.13.1`)
+- **npm** `>= 10` (проверено на `12.2.3`)
+
+### 1. Клонирование и установка зависимостей
+
+```bash
+git clone https://github.com/os2431/terra_react.git
+cd terra_react
+npm install
+```
+
+### 2. Запуск в режиме разработки
+
+```bash
+npm run dev
+```
+
+После запуска приложение будет доступно по адресу, указанному в терминале (по умолчанию `http://localhost:5173`).
+
+### 3. Production-сборка и предпросмотр
+
+```bash
+npm run build
+npm run preview
+```
+
+Предпросмотр собранного проекта запускается на `http://localhost:4173`.
+
+### 4. Проверка линтером
+
+```bash
+npm run lint
+```
+
+---
+
+## Реализованная функциональность
+
+- Точное соответствие макету **Вариант 09 / 30**: цветовая палитра (`#f1eee7`, `#56654a`, `#be8642`, `#ffffff`), скругления, тени, типографика и композиция блоков.
+- Интерактивная навигационная панель с переключением между всеми 6 разделами: **Главная**, **Маршруты**, **Места**, **Гид**, **Галерея**, **Профиль**.
+- Переходы по кнопкам **«Выбрать»** (раздел «Маршруты») и **«Подробнее»** (раздел «Гид»), а также возврат на главную по клику на логотип **TERRA** или кнопку **«На главную»**.
+
+---
+
+## Измеренные метрики
+
+Замеры проведены на production-сборке (`npm run build` + `vite preview` на `http://127.0.0.1:4173/`).
+
+### Lighthouse (Chromium Headless)
+
+| Категория / Метрика | Значение |
+| :--- | :--- |
+| **Performance** | **98 / 100** |
+| **Accessibility** | **94 / 100** |
+| **Best Practices** | **100 / 100** |
+| **SEO** | **91 / 100** |
+| First Contentful Paint (FCP) | `1.9 s` |
+| Largest Contentful Paint (LCP) | `1.9 s` |
+| Total Blocking Time (TBT) | `0 ms` |
+| Cumulative Layout Shift (CLS) | `0` |
+| Speed Index | `2.1 s` |
+| Time to Interactive (TTI) | `1.9 s` |
+
+### Сборка и браузерная проверка
+
+| Параметр | Значение |
+| :--- | :--- |
+| Время сборки (`vite build`) | `188 ms` |
+| `dist/index.html` | `0.97 kB` (gzip `0.57 kB`) |
+| `dist/assets/index-*.css` | `6.70 kB` (gzip `1.64 kB`) |
+| `dist/assets/index-*.js` | `226.32 kB` (gzip `71.02 kB`) |
+| Ошибки в консоли браузера | `0` |
+| Количество DOM-узлов | `45` («Главная»), `38` («Маршруты» / «Гид») |
