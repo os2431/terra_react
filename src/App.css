@@ -20,3 +20,20 @@
   flex-direction: column;
   justify-content: center;
 }
+
+@media (max-width: 1024px) {
+  .terra-page {
+    padding: 20px 24px 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .terra-page {
+    padding: 14px 16px 14px;
+  }
+
+  .terra-container {
+    gap: 20px;
+  }
+}
+

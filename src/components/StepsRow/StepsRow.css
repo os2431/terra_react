@@ -31,3 +31,16 @@
   font-weight: 700;
   color: var(--color-text-primary);
 }
+
+@media (max-width: 960px) {
+  .terra-steps {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .terra-step-card {
+    gap: 24px;
+    padding: 16px 20px;
+  }
+}
+

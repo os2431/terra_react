@@ -124,3 +124,47 @@
 .terra-swatch-circle--olive {
   background-color: var(--color-olive);
 }
+
+@media (max-width: 960px) {
+  .terra-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .terra-feature-card {
+    min-height: 240px;
+    padding: 28px 32px;
+    border-radius: var(--radius-lg);
+  }
+
+  .terra-hero__title {
+    margin-bottom: 24px;
+  }
+
+  .terra-hero__description {
+    margin-bottom: 32px;
+  }
+}
+
+@media (max-width: 540px) {
+  .terra-hero__actions {
+    gap: 16px;
+  }
+
+  .terra-hero__cta {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .terra-swatch-group {
+    width: 100%;
+    gap: 14px;
+  }
+
+  .terra-swatch-card {
+    flex: 1;
+    width: auto;
+    height: 88px;
+  }
+}
+
