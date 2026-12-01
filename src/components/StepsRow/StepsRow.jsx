@@ -1,13 +1,19 @@
 import './StepsRow.css';
 
-export function StepsRow({ steps }) {
+export function StepsRow({ steps, onSelectStep }) {
   return (
     <section className="terra-steps" aria-label="Основные этапы">
       {steps.map((step) => (
-        <article key={step.number} className="terra-step-card">
+        <button
+          key={step.number}
+          type="button"
+          className="terra-step-card"
+          onClick={() => onSelectStep(step)}
+          aria-label={`${step.number} ${step.title} — подробнее`}
+        >
           <span className="terra-step-card__number">{step.number}</span>
-          <h2 className="terra-step-card__title">{step.title}</h2>
-        </article>
+          <span className="terra-step-card__title">{step.title}</span>
+        </button>
       ))}
     </section>
   );
